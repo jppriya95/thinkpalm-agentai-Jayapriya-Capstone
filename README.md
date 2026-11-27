@@ -1,4 +1,5 @@
 # CBU TAAS End-to-End Agentic QA Pipeline
+**Walkthrough Demo:** [Watch Loom Walkthrough (<= 5 min)] (https://www.loom.com/share/b68112bdd4054cb39b1f5e6a32b42214)
 
 - **Name:** Jayapriya
 - **Track:** Agentic AI Engineering
